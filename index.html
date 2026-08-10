@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Ezimano Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">Ezimano</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero" id="home">
+      <div class="hero-text">
+        <h2>I’m Frontend Developer<br><span>Ezimano Kelvin Abale</span></h2>
+        <p>Building clean, responsive, and modern web experiences.</p>
+        <button>Learn More</button>
+      </div>
+      <div class="hero-image">
+        <!-- Replace with your actual photo link -->
+        <img src="https://via.placeholder.com/300x400" alt="Ezimano Kelvin Abale">
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I’m Ezimano, a frontend developer intern at CodeAlpha. Passionate about creating interactive and user‑friendly web applications.</p>
+  </section>
+
+  <section id="services">
+    <h2>My Services</h2>
+    <div class="service-boxes">
+      <div class="box"><h3>Web Design</h3><p>Modern, responsive websites tailored to your brand.</p></div>
+      <div class="box"><h3>UI/UX Design</h3><p>Clean interfaces and smooth user experiences.</p></div>
+      <div class="box"><h3>Frontend Development</h3><p>Interactive apps using HTML, CSS, and JavaScript.</p></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skill"><span>HTML5</span><div class="progress"><div class="progress-bar" style="width:95%">95%</div></div></div>
+    <div class="skill"><span>CSS3</span><div class="progress"><div class="progress-bar" style="width:90%">90%</div></div></div>
+    <div class="skill"><span>JavaScript</span><div class="progress"><div class="progress-bar" style="width:80%">80%</div></div></div>
+    <div class="skill"><span>React</span><div class="progress"><div class="progress-bar" style="width:70%">70%</div></div></div>
+    <div class="skill"><span>SEO</span><div class="progress"><div class="progress-bar" style="width:85%">85%</div></div></div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="event.preventDefault(); sendMessage();">
+      <input type="text" id="name" placeholder="Your Name" required><br><br>
+      <textarea id="message" placeholder="Your Message" required></textarea><br><br>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Ezimano Kelvin Abale</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
