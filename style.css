@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: #eee;
+}
+
+header { background: #000; padding: 20px; }
+nav { display: flex; justify-content: space-between; align-items: center; }
+nav ul { list-style: none; display: flex; gap: 20px; }
+nav a { color: #eee; text-decoration: none; transition: color 0.3s; }
+nav a:hover { color: #00ff88; }
+
+.hero { display: flex; justify-content: space-between; align-items: center; padding: 60px 20px; }
+.hero-text { max-width: 50%; }
+.hero h2 span { color: #00ff88; }
+.hero-image img { width: 300px; border-radius: 10px; box-shadow: 0 0 15px rgba(0,255,136,0.5); }
+
+button { background: #00ff88; border: none; padding: 10px 20px; cursor: pointer; font-weight: bold; }
+button:hover { background: #00cc66; }
+
+section { padding: 50px 20px; opacity: 0; transform: translateY(30px); transition: all 0.6s ease-out; }
+section.fade-in { opacity: 1; transform: translateY(0); }
+
+.service-boxes { display: flex; gap: 20px; flex-wrap: wrap; }
+.box { background: #222; padding: 20px; border-radius: 8px; flex: 1; min-width: 200px; }
+
+.skill { margin-bottom: 20px; }
+.skill span { display: block; margin-bottom: 5px; font-weight: bold; }
+.progress { background: #333; border-radius: 20px; overflow: hidden; height: 25px; }
+.progress-bar { background: #00ff88; height: 100%; text-align: right; padding-right: 10px; color: #000; font-weight: bold; line-height: 25px; transition: width 1s ease-in-out; }
+
+footer { background: #000; text-align: center; padding: 20px; }
