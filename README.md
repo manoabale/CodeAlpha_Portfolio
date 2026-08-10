@@ -13,3 +13,4 @@ This is a personal portfolio project built with HTML, CSS, and JavaScript for th
 
 ## How to Run
 Open `index.html` in your browser.
+https://manoabale.github.io/codeAlpha_portfolio/
